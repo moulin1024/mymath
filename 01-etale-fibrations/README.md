@@ -37,21 +37,13 @@ through the formal neighborhood of the origin.
 | Path | Content |
 |---|---|
 | [`paper/paper.pdf`](paper/paper.pdf) | the paper (12 pages) |
-| [`paper/build/`](paper/build) | LaTeX sources: `main.tex`, `preamble.tex`, `sections/`, `references.tex` |
 | [`lean/`](lean/README.md) | the Lean 4 formalization (library `EtaleFibrations`) |
 | [`lean/ComparatorChallenges/EtaleFibrations.lean`](lean/ComparatorChallenges/EtaleFibrations.lean) | the main statements, using only Mathlib, for checking with Comparator |
 | [`lean/formalization.yaml`](lean/formalization.yaml) | catalogue of the formalization ([formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) schema v0.4) |
 
-## Reproducing
+## Checking the formal proofs
 
-The paper:
-
-```sh
-cd paper/build
-latexmk -pdf main.tex
-```
-
-The formal proofs (Lean is installed with [elan](https://github.com/leanprover/elan)):
+Lean is installed with [elan](https://github.com/leanprover/elan).
 
 ```sh
 cd lean
@@ -91,5 +83,5 @@ author takes full responsibility for the content.
 
 ## License
 
-The paper (`paper/paper.pdf` and the sources in `paper/build/`) is licensed under
+The paper (`paper/paper.pdf`) is licensed under
 [CC BY 4.0](paper/LICENSE). The Lean code and scripts are licensed under the [MIT license](lean/LICENSE).

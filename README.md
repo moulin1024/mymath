@@ -1,7 +1,7 @@
 # mymath
 
-Mathematical results by Mou Lin. Each result has its own folder with the paper, its LaTeX sources,
-a citation entry and, where available, a Lean formalization with a
+Mathematical results by Mou Lin. Each result has its own folder with the paper (PDF), a
+citation entry and, where available, a Lean formalization with a
 [Comparator](https://github.com/leanprover/comparator) challenge.
 
 | No. | Result | Date | Paper | Formal verification |
