@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{preamble}
+
+\begin{document}
+
+\thispagestyle{fancy}
+\begin{center}
+{\LARGE \'Etale Nontrivial $\Aff^2$-Fibrations over the Affine Plane}\\[14pt]
+{\large Mou Lin}\\[4pt]
+{\small Max Planck Computing and Data Facility, Gie\ss{}enbachstra\ss{}e~2, 85748 Garching, Germany}\\[8pt]
+December 23, 2026
+\end{center}
+
+\begin{abstract}
+\noindent We show that for every field $k$, all positive integers $e$ and $n$, and every polynomial $P\in k[z]$ of degree $m$ with $n(2m-1)<em(m-1)$, the polynomial $f=y+x^n(x^ez+y(yu+P(z)))$ is not a variable of $k[x,y,z,u]$, although it is a residual variable of $k[x][y,z,u]$ and becomes a variable after one variable is added. The $\Aff^2$-fibration $(x,f)\colon\Aff^4\to\Aff^2$ is locally trivial over the punctured plane but trivial over no \'etale neighborhood of the origin, disproving the Dolgachev--Weisfeiler Conjecture for fibers $\Aff^2$ in characteristic zero, and $f\colon\Aff^4\to\Aff^1$ is an $\Aff^3$-fibration which is not locally trivial in the \'etale topology. These polynomials include all but one of the polynomials that V\'en\'ereau listed as possible non-variables, and they disprove conjectures of V\'en\'ereau and of Lewis on residual variables. The proof replaces locally nilpotent derivations by substitutions, which work in every characteristic, and all results have been formally verified in Lean.
+\end{abstract}
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-family}
+\input{sections/04-leading-forms}
+\input{sections/05-formal-neighborhoods}
+\input{sections/06-proof-of-main-theorem}
+\input{sections/07-formal-verification}
+\input{sections/08-ai-disclosure}
+\input{references}
+
+\end{document}

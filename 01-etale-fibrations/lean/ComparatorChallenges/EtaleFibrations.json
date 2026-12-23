@@ -1,0 +1,19 @@
+{
+  "challenge_module": "ComparatorChallenges.EtaleFibrations",
+  "solution_module": "EtaleFibrations.Main",
+  "theorem_names": [
+    "EtaleFibrations.theorem_1_1_i",
+    "EtaleFibrations.theorem_1_1_ii",
+    "EtaleFibrations.theorem_1_1_iii",
+    "EtaleFibrations.theorem_1_1_iv",
+    "EtaleFibrations.corollary_1_1",
+    "EtaleFibrations.quartic_1_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

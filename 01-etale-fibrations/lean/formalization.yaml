@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Catalogue of the formalized results of the paper. Paths are relative to lean/.
+version: "v0.4"
+
+project:
+  name: "Étale Nontrivial 𝔸²-Fibrations over the Affine Plane: Lean formalization"
+  description: >-
+    Lean 4 formalization, over every field, of every numbered result of the paper
+    "Étale Nontrivial 𝔸²-Fibrations over the Affine Plane", including Theorem 1.1 and
+    Corollary 1.2.
+  authors: ["Mou Lin"]
+  license: "MIT"
+
+sources:
+  - title: "Étale Nontrivial 𝔸²-Fibrations over the Affine Plane"
+    authors: ["Mou Lin"]
+    id: ../paper/paper.pdf
+    type: article
+    relationship: formalizes
+    author_endorsement: participated
+
+related_formalizations:
+  - id: https://github.com/leanprover-community/mathlib4
+    relationship: builds-on
+
+  - id: https://github.com/leanprover/lean4
+    relationship: builds-on
+
+status:
+  scope: "Complete: every numbered result of the paper, with exactly its hypotheses."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  # Entries use source-qualified declaration names and the files containing them.
+  main_results:
+    - comparator_config: ComparatorChallenges/EtaleFibrations.json
+      declaration: EtaleFibrations.theorem_1_1_i
+      file: EtaleFibrations/Main.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+    - comparator_config: ComparatorChallenges/EtaleFibrations.json
+      declaration: EtaleFibrations.theorem_1_1_ii
+      file: EtaleFibrations/Main.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+    - comparator_config: ComparatorChallenges/EtaleFibrations.json
+      declaration: EtaleFibrations.theorem_1_1_iii
+      file: EtaleFibrations/Main.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+    - comparator_config: ComparatorChallenges/EtaleFibrations.json
+      declaration: EtaleFibrations.theorem_1_1_iv
+      file: EtaleFibrations/Main.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+    - comparator_config: ComparatorChallenges/EtaleFibrations.json
+      declaration: EtaleFibrations.corollary_1_1
+      file: EtaleFibrations/Main.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+    - comparator_config: ComparatorChallenges/EtaleFibrations.json
+      declaration: EtaleFibrations.quartic_1_1
+      file: EtaleFibrations/Main.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["claude-opus-5-5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Parallel subagents, each working in its own copy of the project and checking its work
+        with `lake build`; results merged and audited with `Audit.lean`.
+
+review:
+  status: agent-reviewed
+  notes: >-
+    The statements were compared with the paper by the formalizing agent, and the Comparator
+    challenge was compared with the proofs by `scripts/CheckChallenge.lean`. Comparator itself has
+    not been run on this release.
+
+acknowledgements: >-
+  Thank you to the authors of Lean 4, Mathlib, Lake and Comparator.
